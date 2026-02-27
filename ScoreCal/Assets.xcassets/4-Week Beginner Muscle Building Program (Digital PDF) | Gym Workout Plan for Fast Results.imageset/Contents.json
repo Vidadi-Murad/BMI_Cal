@@ -1,0 +1,23 @@
+{
+  "images" : [
+    {
+      "filename" : "4-Week Beginner Muscle Building Program (Digital PDF) | Gym Workout Plan for Fast Results.jpg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "filename" : "4-Week Beginner Muscle Building Program (Digital PDF) | Gym Workout Plan for Fast Results@2x.jpg",
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "filename" : "4-Week Beginner Muscle Building Program (Digital PDF) | Gym Workout Plan for Fast Results@3x.jpg",
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
